@@ -3,4 +3,4 @@
 ## Charlie Dovie
 #### LSU MECHANICAL ENGINEERING
 #### -Graduation in Spring 2030-
-![Charlie_Dovie_Resume (2).pdf](downloads/file:///C:/Users/Chuck/AppData/Local/Temp/Charlie_Dovie_Resume.2-1%20(1).png)
+![Charlie_Dovie_Resume (2).pdf](Charlie_Dovie_Resume.2-1.png)
