@@ -14,4 +14,7 @@ https://lsumail2.sharepoint.com/:w:/s/Team-MIE-ME1212-F26-ME1212_Group1-1/IQAHu9
 <h2> Dimensioned Drawing and Reference
   <img src="ME(4)13.png" width="800" alt="Dimensioned Drawing">
   <img src="IMG_50181.JPEG" width="800" alt="Reference Drawing">
+<h2> Fusion360-created technical drawing and Reference
+  <img src="ME(4)13.png" width="800" alt="Dimensioned Drawing">
+  <img src="IMG_50181.JPEG" width="800" alt="Reference Drawing">
 </p>
