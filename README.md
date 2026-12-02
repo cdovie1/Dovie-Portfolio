@@ -1,3 +1,5 @@
-# Charlie Dovie's Engineering Portfolio
-# LSU MECHANICAL ENGINEERING
-# -Graduation in Spring 2030-
+# Engineering Portfolio
+
+## Charlie Dovie
+#### LSU MECHANICAL ENGINEERING
+#### -Graduation in Spring 2030-
