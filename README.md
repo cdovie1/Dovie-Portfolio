@@ -10,7 +10,7 @@
 <h2> Personal Contributions: </h2>
 <img src="VacuumBody(CD)(1)-1.png" width="800" alt="Personal Work">
 <h2> Overall Project: </h2>
-https://lsumail2.sharepoint.com/:w:/s/Team-MIE-ME1212-F26-ME1212_Group1-1/IQAHu9NKBxHgTqX3-Nr_LKFsAcxrCxR-TKkXMUyekdKCbw0?e=V9nXFA
+<p> https://lsumail2.sharepoint.com/:w:/s/Team-MIE-ME1212-F26-ME1212_Group1-1/IQAHu9NKBxHgTqX3-Nr_LKFsAcxrCxR-TKkXMUyekdKCbw0?e=V9nXFA </p>
 <h1> Important Works </h2>
 <h2> Dimensioned Drawing and Reference: </h2>
   <img src="ME(4)13.png" width="800" alt="Dimensioned Drawing">
