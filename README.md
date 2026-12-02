@@ -1,6 +1,6 @@
 
 # Engineering Portfolio
-<p style="text-align: center"> Charlie Dovie <br> LSU MECHANICAL ENGINEERING <br> -Graduation in Spring 2030- </p>
+<p style="text-align: center"> LSU MECHANICAL ENGINEERING <br> -Graduation in Spring 2030- </p>
 
 
 
